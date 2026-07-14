@@ -1,0 +1,434 @@
+<!-- profile.html -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>arun_codes • Pixora</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Grand+Hotel&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">
+                Pixora
+            </a>
+
+
+            <label class="search-box">
+
+                <span>⌕</span>
+
+                <input id="searchInput" type="search" placeholder="Search">
+
+                <button id="clearSearch" class="clear-search" type="button">
+                    ×
+                </button>
+
+            </label>
+
+
+            <nav class="nav-icons">
+
+                <a class="nav-link" href="index.html">
+                    ⌂
+                </a>
+
+                <button class="icon-button" id="messageButton">
+                    ◫
+                </button>
+
+                <button class="icon-button" id="exploreButton">
+                    ◇
+                </button>
+
+                <button class="icon-button" id="themeButton">
+                    ☾
+                </button>
+
+                <a href="profile.html">
+
+                    <img src="https://i.pravatar.cc/100?img=12" alt="Profile" class="nav-profile active-profile">
+
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main class="profile-container">
+
+        <section class="profile-header">
+
+            <div class="profile-picture-ring">
+
+                <img src="https://i.pravatar.cc/300?img=12" alt="Arun profile picture">
+
+            </div>
+
+
+            <div class="profile-information">
+
+                <div class="profile-title">
+
+                    <h1>
+                        arun_codes
+                        <span class="verified">✓</span>
+                    </h1>
+
+                    <button class="edit-button" id="editProfile">
+                        Edit profile
+                    </button>
+
+                    <button class="edit-button" id="shareProfile">
+                        Share profile
+                    </button>
+
+                    <button class="settings-button" id="settingsButton">
+                        ⚙
+                    </button>
+
+                </div>
+
+
+                <div class="profile-statistics">
+
+                    <button>
+                        <strong>12</strong> posts
+                    </button>
+
+                    <button>
+                        <strong>1,248</strong> followers
+                    </button>
+
+                    <button>
+                        <strong>356</strong> following
+                    </button>
+
+                </div>
+
+
+                <div class="profile-bio">
+
+                    <h3>Arun Prasath</h3>
+
+                    <p>Digital creator</p>
+
+                    <p>Java Full Stack Developer 👨‍💻</p>
+
+                    <p>
+                        Building projects with HTML, CSS, JavaScript and Java.
+                    </p>
+
+                    <p>📍 Bengaluru, India</p>
+
+                    <a href="https://github.com/" target="_blank" rel="noopener">
+                        github.com/arunprasath
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="highlights">
+
+            <button>
+
+                <span>
+                    <img src="https://picsum.photos/seed/coding-highlight/200/200" alt="Projects">
+                </span>
+
+                <strong>Projects</strong>
+
+            </button>
+
+
+            <button>
+
+                <span>
+                    <img src="https://picsum.photos/seed/java-highlight/200/200" alt="Java">
+                </span>
+
+                <strong>Java</strong>
+
+            </button>
+
+
+            <button>
+
+                <span>
+                    <img src="https://picsum.photos/seed/travel-highlight/200/200" alt="Bengaluru">
+                </span>
+
+                <strong>Bengaluru</strong>
+
+            </button>
+
+
+            <button>
+
+                <span>
+                    <img src="https://picsum.photos/seed/friends-highlight/200/200" alt="Friends">
+                </span>
+
+                <strong>Friends</strong>
+
+            </button>
+
+
+            <button>
+
+                <span class="new-highlight">＋</span>
+
+                <strong>New</strong>
+
+            </button>
+
+        </section>
+
+
+        <section class="mobile-statistics">
+
+            <div>
+                <strong>12</strong>
+                <span>Posts</span>
+            </div>
+
+            <div>
+                <strong>1,248</strong>
+                <span>Followers</span>
+            </div>
+
+            <div>
+                <strong>356</strong>
+                <span>Following</span>
+            </div>
+
+        </section>
+
+
+        <section class="profile-tabs">
+
+            <button class="profile-tab active-tab" data-tab="posts">
+                ▦ <span>Posts</span>
+            </button>
+
+            <button class="profile-tab" data-tab="reels">
+                ▷ <span>Reels</span>
+            </button>
+
+            <button class="profile-tab" data-tab="saved">
+                ▱ <span>Saved</span>
+            </button>
+
+            <button class="profile-tab" data-tab="tagged">
+                ♙ <span>Tagged</span>
+            </button>
+
+        </section>
+
+
+        <section class="tab-panel active-panel" id="postsPanel">
+
+            <div class="photo-grid">
+
+                <button class="photo-item">
+                    <img src="https://picsum.photos/seed/arun-post-1/600/600" alt="Post 1">
+                    <span class="photo-overlay">
+                        <b>♥ 113</b>
+                        <b>◯ 9</b>
+                    </span>
+                </button>
+
+                <button class="photo-item">
+                    <img src="https://picsum.photos/seed/arun-post-2/600/600" alt="Post 2">
+                    <span class="photo-overlay">
+                        <b>♥ 126</b>
+                        <b>◯ 10</b>
+                    </span>
+                </button>
+
+                <button class="photo-item">
+                    <img src="https://picsum.photos/seed/arun-post-3/600/600" alt="Post 3">
+                    <span class="photo-overlay">
+                        <b>♥ 139</b>
+                        <b>◯ 11</b>
+                    </span>
+                </button>
+
+                <button class="photo-item">
+                    <img src="https://picsum.photos/seed/arun-post-4/600/600" alt="Post 4">
+                    <span class="photo-overlay">
+                        <b>♥ 152</b>
+                        <b>◯ 12</b>
+                    </span>
+                </button>
+
+                <button class="photo-item">
+                    <img src="https://picsum.photos/seed/arun-post-5/600/600" alt="Post 5">
+                    <span class="photo-overlay">
+                        <b>♥ 165</b>
+                        <b>◯ 13</b>
+                    </span>
+                </button>
+
+                <button class="photo-item">
+                    <img src="https://picsum.photos/seed/arun-post-6/600/600" alt="Post 6">
+                    <span class="photo-overlay">
+                        <b>♥ 178</b>
+                        <b>◯ 14</b>
+                    </span>
+                </button>
+
+                <button class="photo-item">
+                    <img src="https://picsum.photos/seed/arun-post-7/600/600" alt="Post 7">
+                    <span class="photo-overlay">
+                        <b>♥ 191</b>
+                        <b>◯ 15</b>
+                    </span>
+                </button>
+
+                <button class="photo-item">
+                    <img src="https://picsum.photos/seed/arun-post-8/600/600" alt="Post 8">
+                    <span class="photo-overlay">
+                        <b>♥ 204</b>
+                        <b>◯ 16</b>
+                    </span>
+                </button>
+
+                <button class="photo-item">
+                    <img src="https://picsum.photos/seed/arun-post-9/600/600" alt="Post 9">
+                    <span class="photo-overlay">
+                        <b>♥ 217</b>
+                        <b>◯ 17</b>
+                    </span>
+                </button>
+
+                <button class="photo-item">
+                    <img src="https://picsum.photos/seed/arun-post-10/600/600" alt="Post 10">
+                    <span class="photo-overlay">
+                        <b>♥ 230</b>
+                        <b>◯ 18</b>
+                    </span>
+                </button>
+
+                <button class="photo-item">
+                    <img src="https://picsum.photos/seed/arun-post-11/600/600" alt="Post 11">
+                    <span class="photo-overlay">
+                        <b>♥ 243</b>
+                        <b>◯ 19</b>
+                    </span>
+                </button>
+
+                <button class="photo-item">
+                    <img src="https://picsum.photos/seed/arun-post-12/600/600" alt="Post 12">
+                    <span class="photo-overlay">
+                        <b>♥ 256</b>
+                        <b>◯ 20</b>
+                    </span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <section class="tab-panel empty-panel" id="reelsPanel">
+            <div>▷</div>
+            <h2>Share a reel</h2>
+            <p>Your reels will appear here.</p>
+        </section>
+
+
+        <section class="tab-panel empty-panel" id="savedPanel">
+            <div>▱</div>
+            <h2>Save</h2>
+            <p>Only you can see what you have saved.</p>
+        </section>
+
+
+        <section class="tab-panel empty-panel" id="taggedPanel">
+            <div>♙</div>
+            <h2>Photos of you</h2>
+            <p>
+                When people tag you in photos, they will appear here.
+            </p>
+        </section>
+
+    </main>
+
+
+    <nav class="mobile-nav">
+
+        <a href="index.html">⌂</a>
+
+        <button id="mobileExplore">◇</button>
+
+        <button id="mobileCreate">＋</button>
+
+        <button id="mobileTheme">☾</button>
+
+        <a href="profile.html">
+            <img src="https://i.pravatar.cc/100?img=12" alt="Profile">
+        </a>
+
+    </nav>
+
+
+    <div class="modal hidden" id="editModal">
+
+        <div class="dialog-card">
+
+            <button class="dialog-close">×</button>
+
+            <h2>Edit profile</h2>
+
+            <label>
+                Name
+
+                <input id="editName" value="Arun Prasath">
+            </label>
+
+            <label>
+                Bio
+
+                <textarea id="editBio" rows="4">Java Full Stack Developer 👨‍💻</textarea>
+            </label>
+
+            <button id="saveProfile" class="primary-button">
+                Save changes
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,597 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pixora responsive Instagram clone built with HTML, CSS and JavaScript">
+    <title>Pixora • Feed</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Grand+Hotel&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">Pixora</a>
+
+            <label class="search-box">
+                <span>⌕</span>
+
+                <input id="searchInput" type="search" placeholder="Search users or captions">
+
+                <button id="clearSearch" class="clear-search" type="button">
+                    ×
+                </button>
+            </label>
+
+            <nav class="nav-icons">
+
+                <a class="nav-link active" href="index.html" title="Home">
+                    ⌂
+                </a>
+
+                <button class="icon-button" id="messageButton" title="Messages">
+                    ◫
+                </button>
+
+                <button class="icon-button" id="exploreButton" title="Explore">
+                    ◇
+                </button>
+
+                <button class="icon-button" id="themeButton" title="Dark mode">
+                    ☾
+                </button>
+
+                <a href="profile.html" title="Profile">
+                    <img src="https://i.pravatar.cc/100?img=12" alt="Arun profile" class="nav-profile">
+                </a>
+
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main class="app-layout">
+
+        <section class="feed-column">
+
+            <section class="stories-card">
+
+                <button class="story" data-name="Your Story" data-image="https://i.pravatar.cc/500?img=12">
+                    <span class="story-ring your-story">
+                        <img src="https://i.pravatar.cc/150?img=12" alt="Your Story">
+                        <i>+</i>
+                    </span>
+
+                    <span>Your Story</span>
+                </button>
+
+
+                <button class="story" data-name="Ananya" data-image="https://picsum.photos/seed/ananya-story/700/1000">
+                    <span class="story-ring">
+                        <img src="https://i.pravatar.cc/150?img=47" alt="Ananya">
+                    </span>
+
+                    <span>Ananya</span>
+                </button>
+
+
+                <button class="story" data-name="Rahul" data-image="https://picsum.photos/seed/rahul-story/700/1000">
+                    <span class="story-ring">
+                        <img src="https://i.pravatar.cc/150?img=11" alt="Rahul">
+                    </span>
+
+                    <span>Rahul</span>
+                </button>
+
+
+                <button class="story" data-name="Priya" data-image="https://picsum.photos/seed/priya-story/700/1000">
+                    <span class="story-ring">
+                        <img src="https://i.pravatar.cc/150?img=32" alt="Priya">
+                    </span>
+
+                    <span>Priya</span>
+                </button>
+
+
+                <button class="story" data-name="Vikram" data-image="https://picsum.photos/seed/vikram-story/700/1000">
+                    <span class="story-ring">
+                        <img src="https://i.pravatar.cc/150?img=15" alt="Vikram">
+                    </span>
+
+                    <span>Vikram</span>
+                </button>
+
+
+                <button class="story" data-name="Meera" data-image="https://picsum.photos/seed/meera-story/700/1000">
+                    <span class="story-ring">
+                        <img src="https://i.pravatar.cc/150?img=45" alt="Meera">
+                    </span>
+
+                    <span>Meera</span>
+                </button>
+
+
+                <button class="story" data-name="Kavin" data-image="https://picsum.photos/seed/kavin-story/700/1000">
+                    <span class="story-ring">
+                        <img src="https://i.pravatar.cc/150?img=53" alt="Kavin">
+                    </span>
+
+                    <span>Kavin</span>
+                </button>
+
+            </section>
+
+
+            <div id="emptySearch" class="empty-search hidden">
+                <div>⌕</div>
+                <h2>No posts found</h2>
+                <p>Try another username, location or caption.</p>
+            </div>
+
+
+            <section class="posts">
+
+                <article class="post-card" data-search="ananya creates bengaluru city views skyline travel">
+
+                    <header class="post-header">
+
+                        <a href="profile.html" class="post-user">
+
+                            <span class="mini-ring">
+                                <img src="https://i.pravatar.cc/100?img=47" alt="Ananya">
+                            </span>
+
+                            <span>
+                                <strong>ananya_creates</strong>
+                                <small>Bengaluru, India</small>
+                            </span>
+
+                        </a>
+
+                        <button class="more-button">•••</button>
+
+                    </header>
+
+
+                    <div class="post-image-wrapper">
+
+                        <img src="https://picsum.photos/seed/city-view-2026/900/900" alt="City skyline"
+                            class="post-image">
+
+                        <span class="big-heart">♥</span>
+
+                    </div>
+
+
+                    <div class="post-content">
+
+                        <div class="post-actions">
+
+                            <div>
+                                <button class="action-button like-button" data-liked="false">
+                                    ♡
+                                </button>
+
+                                <button class="action-button comment-button">
+                                    ◯
+                                </button>
+
+                                <button class="action-button share-button">
+                                    ⌁
+                                </button>
+                            </div>
+
+                            <button class="action-button save-button" data-saved="false">
+                                ▱
+                            </button>
+
+                        </div>
+
+
+                        <p class="likes">
+                            <span class="like-count">154</span> likes
+                        </p>
+
+
+                        <p class="caption">
+                            <strong>ananya_creates</strong>
+                            Exploring beautiful city views today! The Bengaluru skyline
+                            never disappoints. 🌆
+                            <span class="hashtags">
+                                #citylife #bengaluru
+                            </span>
+                        </p>
+
+
+                        <button class="comments-button">
+                            View comments
+                        </button>
+
+
+                        <div class="comments-list hidden">
+
+                            <p>
+                                <strong>meera_clicks</strong>
+                                This view is amazing! 🔥
+                            </p>
+
+                            <p>
+                                <strong>rahul_travels</strong>
+                                Beautiful shot.
+                            </p>
+
+                        </div>
+
+
+                        <p class="post-time">2 hours ago</p>
+
+
+                        <form class="comment-form">
+
+                            <input type="text" placeholder="Add a comment…" maxlength="120">
+
+                            <button type="submit" disabled>
+                                Post
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </article>
+
+
+                <article class="post-card" data-search="rahul travels ooty tamil nadu mountains nature weekend">
+
+                    <header class="post-header">
+
+                        <a href="#" class="post-user">
+
+                            <span class="mini-ring">
+                                <img src="https://i.pravatar.cc/100?img=11" alt="Rahul">
+                            </span>
+
+                            <span>
+                                <strong>rahul_travels</strong>
+                                <small>Ooty, Tamil Nadu</small>
+                            </span>
+
+                        </a>
+
+                        <button class="more-button">•••</button>
+
+                    </header>
+
+
+                    <div class="post-image-wrapper">
+
+                        <img src="https://picsum.photos/seed/ooty-mountains-2026/900/1050"
+                            alt="Green mountain landscape" class="post-image portrait">
+
+                        <span class="big-heart">♥</span>
+
+                    </div>
+
+
+                    <div class="post-content">
+
+                        <div class="post-actions">
+
+                            <div>
+                                <button class="action-button like-button" data-liked="false">
+                                    ♡
+                                </button>
+
+                                <button class="action-button comment-button">
+                                    ◯
+                                </button>
+
+                                <button class="action-button share-button">
+                                    ⌁
+                                </button>
+                            </div>
+
+                            <button class="action-button save-button" data-saved="false">
+                                ▱
+                            </button>
+
+                        </div>
+
+
+                        <p class="likes">
+                            <span class="like-count">287</span> likes
+                        </p>
+
+
+                        <p class="caption">
+                            <strong>rahul_travels</strong>
+                            A peaceful weekend surrounded by mist, tea gardens and
+                            mountains. ⛰️
+                            <span class="hashtags">
+                                #ooty #travel
+                            </span>
+                        </p>
+
+
+                        <button class="comments-button">
+                            View comments
+                        </button>
+
+
+                        <div class="comments-list hidden">
+
+                            <p>
+                                <strong>ananya_creates</strong>
+                                Adding this to my list!
+                            </p>
+
+                        </div>
+
+
+                        <p class="post-time">5 hours ago</p>
+
+
+                        <form class="comment-form">
+
+                            <input type="text" placeholder="Add a comment…" maxlength="120">
+
+                            <button type="submit" disabled>
+                                Post
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </article>
+
+
+                <article class="post-card" data-search="priya foodie coimbatore food dosa south indian restaurant">
+
+                    <header class="post-header">
+
+                        <a href="#" class="post-user">
+
+                            <span class="mini-ring">
+                                <img src="https://i.pravatar.cc/100?img=32" alt="Priya">
+                            </span>
+
+                            <span>
+                                <strong>priya_foodie</strong>
+                                <small>Coimbatore, India</small>
+                            </span>
+
+                        </a>
+
+                        <button class="more-button">•••</button>
+
+                    </header>
+
+
+                    <div class="post-image-wrapper">
+
+                        <img src="https://picsum.photos/seed/tamil-food-2026/900/900" alt="Restaurant food"
+                            class="post-image">
+
+                        <span class="big-heart">♥</span>
+
+                    </div>
+
+
+                    <div class="post-content">
+
+                        <div class="post-actions">
+
+                            <div>
+                                <button class="action-button like-button" data-liked="false">
+                                    ♡
+                                </button>
+
+                                <button class="action-button comment-button">
+                                    ◯
+                                </button>
+
+                                <button class="action-button share-button">
+                                    ⌁
+                                </button>
+                            </div>
+
+                            <button class="action-button save-button" data-saved="false">
+                                ▱
+                            </button>
+
+                        </div>
+
+
+                        <p class="likes">
+                            <span class="like-count">96</span> likes
+                        </p>
+
+
+                        <p class="caption">
+                            <strong>priya_foodie</strong>
+                            Delicious food makes every day better! Found a lovely place
+                            in Coimbatore. 🍽️
+                            <span class="hashtags">
+                                #foodie #coimbatore
+                            </span>
+                        </p>
+
+
+                        <button class="comments-button">
+                            View comments
+                        </button>
+
+
+                        <div class="comments-list hidden">
+
+                            <p>
+                                <strong>kavin.dev</strong>
+                                Location please 😍
+                            </p>
+
+                        </div>
+
+
+                        <p class="post-time">1 day ago</p>
+
+
+                        <form class="comment-form">
+
+                            <input type="text" placeholder="Add a comment…" maxlength="120">
+
+                            <button type="submit" disabled>
+                                Post
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+        </section>
+
+
+        <aside class="right-sidebar">
+
+            <div class="current-user">
+
+                <img src="https://i.pravatar.cc/100?img=12" alt="Arun">
+
+                <div>
+                    <strong>arun_codes</strong>
+                    <span>Arun Prasath</span>
+                </div>
+
+                <a href="profile.html">Switch</a>
+
+            </div>
+
+
+            <div class="suggestion-title">
+                <span>Suggested for you</span>
+                <button id="seeAllSuggestions">See All</button>
+            </div>
+
+
+            <div class="suggestions">
+
+                <div class="suggestion">
+
+                    <img src="https://i.pravatar.cc/100?img=49" alt="Divya">
+
+                    <div>
+                        <strong>divya.designs</strong>
+                        <span>Followed by Ananya</span>
+                    </div>
+
+                    <button class="follow-button">Follow</button>
+
+                </div>
+
+
+                <div class="suggestion">
+
+                    <img src="https://i.pravatar.cc/100?img=53" alt="Kavin">
+
+                    <div>
+                        <strong>kavin.dev</strong>
+                        <span>New to Pixora</span>
+                    </div>
+
+                    <button class="follow-button">Follow</button>
+
+                </div>
+
+
+                <div class="suggestion">
+
+                    <img src="https://i.pravatar.cc/100?img=45" alt="Meera">
+
+                    <div>
+                        <strong>meera_clicks</strong>
+                        <span>Followed by Rahul</span>
+                    </div>
+
+                    <button class="follow-button">Follow</button>
+
+                </div>
+
+            </div>
+
+
+            <footer class="sidebar-footer">
+
+                <p>
+                    About · Help · Press · API · Jobs · Privacy · Terms
+                </p>
+
+                <p>© 2026 PIXORA</p>
+
+            </footer>
+
+        </aside>
+
+    </main>
+
+
+    <nav class="mobile-nav">
+
+        <a href="index.html">⌂</a>
+
+        <button id="mobileExplore">◇</button>
+
+        <button id="mobileCreate">＋</button>
+
+        <button id="mobileTheme">☾</button>
+
+        <a href="profile.html">
+            <img src="https://i.pravatar.cc/100?img=12" alt="Profile">
+        </a>
+
+    </nav>
+
+
+    <div class="modal hidden" id="storyModal">
+
+        <button class="modal-close">×</button>
+
+        <div class="story-progress">
+            <span></span>
+        </div>
+
+        <div class="story-view">
+
+            <header>
+                <img id="storyAvatar" src="" alt="">
+                <strong id="storyName"></strong>
+            </header>
+
+            <img id="storyImage" src="" alt="Story">
+
+        </div>
+
+    </div>
+
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
